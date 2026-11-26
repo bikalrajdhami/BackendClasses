@@ -19,11 +19,12 @@ app.use(express.json());
 app.use(cors());
 
 // Routes
+
 app.use("/api/students", StudentRoute);
 app.use("/api/teachers", TeacherRoute);
 app.use("/api/class", ClassRoute );
 app.use("/api/attendance", AttendanceRoute);
-app.use("/user", UserRoute);
+app.use("/api/users", UserRoute);
 
 
 // Test route
